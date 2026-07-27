@@ -50,9 +50,10 @@ Beam-focusing metalens designed via unit-cell RCWA lookup table. Contains final 
 
 ## Usage
 
-All plotting scripts expect to be run from within their respective case directories. The shared color palette is in `colors.py` at the cases root.
+From the repository root (after `uv sync`), run plotting scripts with `uv`:
 
 ```bash
-cd cases/qBIC_design
-python plot_BIC_combined.py
+uv run --directory cases/qBIC_design python plot_BIC_combined.py
 ```
+
+The shared color palette is in `colors.py` at the cases root. Scripts expect to execute with their case directory as the working directory (`uv run --directory` handles this).
