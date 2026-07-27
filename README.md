@@ -295,4 +295,4 @@ If you use this repository, please cite the Photonics-GCCE manuscript (citation 
 
 ## License
 
-See the repository license file (if provided) or contact the authors for reuse terms covering skills, prompts, and data.
+This repository is licensed under the [Apache License 2.0](LICENSE).
