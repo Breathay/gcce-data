@@ -1,0 +1,50 @@
+Robustness analysis summary statistics
+============================================================
+
+1. Baseline performance
+  554 nm: center wavelength=553.5 nm, peak T=99.40%
+  604 nm: center wavelength=604.0 nm, peak T=98.09%
+  633 nm: center wavelength=633.0 nm, peak T=99.01%
+
+2. Thickness uniformity statistics (mean ± std)
+
+  ±1%:
+    554 nm: center wavelength=553.78±1.22 nm, T=99.43±0.47%
+    604 nm: center wavelength=604.22±0.96 nm, T=98.32±1.08%
+    633 nm: center wavelength=633.06±1.10 nm, T=98.03±1.15%
+
+  ±2%:
+    554 nm: center wavelength=553.29±2.20 nm, T=98.10±2.15%
+    604 nm: center wavelength=603.84±1.71 nm, T=97.60±2.01%
+    633 nm: center wavelength=632.70±2.08 nm, T=97.31±2.47%
+
+  ±5%:
+    554 nm: center wavelength=552.93±5.70 nm, T=90.39±11.24%
+    604 nm: center wavelength=603.26±4.33 nm, T=93.84±6.13%
+    633 nm: center wavelength=632.97±5.31 nm, T=91.64±8.75%
+
+3. Per-layer sensitivity Top 3
+  layer 11(H, 153.8 nm): sensitivity=11.72%
+  layer 21(H, 113.7 nm): sensitivity=8.68%
+  layer 19(H, 143.9 nm): sensitivity=7.45%
+
+4. Angular stability (TE polarization at 10°)
+  554 nm: shift -2.0 nm, T=100.0%
+  604 nm: shift -2.5 nm, T=97.7%
+  633 nm: shift -3.0 nm, T=96.6%
+
+5. Refractive index error worst case
+  nH=2.33,nL=1.36: max T drop=0.08%
+  nH=2.37,nL=1.40: max T drop=1.23%
+  nH=2.33,nL=1.40: max T drop=0.74%
+  nH=2.37,nL=1.36: max T drop=1.78%
+
+
+Robustness score
+============================================================
+  1. Thickness error (40 pts): 3.8/40
+  2. Sensitivity (25 pts): 0.0/25
+  3. Angular stability (20 pts): 20.0/20
+  4. Refractive index stability (15 pts): 15.0/15
+  ──────────────────────────
+  Total score: 38.8/100

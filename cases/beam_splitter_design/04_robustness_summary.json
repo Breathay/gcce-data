@@ -1,0 +1,15 @@
+{
+  "fom_nominal": 0.9776188729456068,
+  "fom_nominal_100": 97.76188729456068,
+  "min_retention": {
+    "h_pct": 71.01817761935007,
+    "w_pct": 84.67464626412608,
+    "s_pct": 94.96248835572455
+  },
+  "manufacturing_tolerance_recommendation": {
+    "h_nm": "+/- 2~3 (critical)",
+    "w_nm": "+/- 10",
+    "s_nm": "+/- 15 (most robust)"
+  },
+  "sensitivity_ranking": "h > w > s"
+}

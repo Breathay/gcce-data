@@ -1,0 +1,72 @@
+{
+  "title": "1550 nm reflective four-channel dielectric beam splitter — final design",
+  "wavelength_nm": 1550,
+  "structure": {
+    "period_P_nm": 2100.0,
+    "pillar_width_w_nm": 1050.0,
+    "pillar_height_h_nm": 391.0,
+    "spacer_s_nm": 110.0,
+    "pillar_shape": "square",
+    "lattice": "square",
+    "duty_cycle": 0.5,
+    "dbr": {
+      "stack": "S(HL)^4H",
+      "pairs": 4,
+      "Si_thickness_nm": 111.4,
+      "SiO2_thickness_nm": 268.4
+    },
+    "substrate": "SiO2",
+    "materials": {
+      "Si_n_at_1550": 3.4792,
+      "SiO2_n_at_1550": 1.444,
+      "air_n": 1.0
+    }
+  },
+  "simulation": {
+    "engine": "MATLAB Reticolo (reticolo_allege_v9)",
+    "harmonic_orders_nn": [
+      9,
+      9
+    ],
+    "incidence": "normal",
+    "target_orders": [
+      "(+1,0)",
+      "(-1,0)",
+      "(0,+1)",
+      "(0,-1)"
+    ],
+    "target_per_channel": 0.25
+  },
+  "performance_nn9": {
+    "TE_channels": {
+      "(+1,0)": 0.242608,
+      "(-1,0)": 0.242608,
+      "(0,+1)": 0.245263,
+      "(0,-1)": 0.245263
+    },
+    "TM_channels": {
+      "(+1,0)": 0.245054,
+      "(-1,0)": 0.245054,
+      "(0,+1)": 0.242782,
+      "(0,-1)": 0.242782
+    },
+    "unpolarized_channels": {
+      "(+1,0)": 0.243831,
+      "(-1,0)": 0.243831,
+      "(0,+1)": 0.244023,
+      "(0,-1)": 0.244023
+    },
+    "sum4_TE": 0.9757429971244511,
+    "sum4_TM": 0.9756732470322554,
+    "sum4_avg": 0.975708,
+    "R00_avg": 0.001172,
+    "T00_TE": 9.04048576390937e-05,
+    "T00_TM": 9.036954439006185e-05,
+    "FOM_avg": 0.974292,
+    "FOM_100": 97.43,
+    "max_deviation_from_25pct": 2.467,
+    "imbalance_TE": 0.0026548724224213505,
+    "imbalance_TM": 0.00227195041890621
+  },
+  "FOM_formula": "FOM = sum4 - 4*mean((c_i - 0.25)^2) - R00 - T00  (per polarization, then average)"
+}

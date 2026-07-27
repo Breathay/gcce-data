@@ -1,0 +1,6 @@
+﻿round,c,loop_num,total_efficiency_percent,rms_uniformity_percent,pv_uniformity_percent,delta_angle_error_mean_percent,m2_mean,strategy
+1,0.03,30,95.97,87.88,66.79,0.05,1.0005,Deliberately poor baseline
+2,0.15,80,95.8,96.02,91.29,0.05,1.0,Local refinement
+3,0.2,100,95.84,99.36,98.67,0.034,1.0,Parameter scan exploration
+4,0.28,200,95.63,99.49,98.99,0.04,1.0,Robustness validation + extreme exploration
+5,0.28,200,95.63,99.5,99.03,0.04,1.0,Ultimate exploration (15 combinations)
